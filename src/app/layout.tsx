@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: 'niche',
   description:
     'Your cozy personal archive for dramas, comics, hobbies, and quotes.',
-  manifest: '/manifest.webmanifest',
+  manifest: '/manifest.json',
   icons: {
     icon: '/icon-192.png',
     apple: '/icon-512.png',
